@@ -47,6 +47,26 @@ all marked unofficial, and they are all included, because in several of these co
 what practitioners actually open. Marking them honestly and listing them anyway is the point;
 pretending they don't exist would be less useful and no more accurate.
 
+## Dependencies per platform
+
+| | Use | Check the data and test |
+|---|---|---|
+| **Linux** | any current browser | Python 3, standard library only (`tools/`, `python3 -m http.server`); Node 20+ for `node --test tests/*.test.mjs` |
+| **macOS** | any current browser | the same, from Homebrew |
+| **Windows** | any current browser | the same (`py` in place of `python3`) |
+
+```
+# Fedora (on an Atomic desktop, inside a toolbox)
+sudo dnf install python3 nodejs
+# Debian 13+ / Ubuntu
+sudo apt install python3 nodejs
+# macOS, Homebrew
+brew install python node
+# Windows
+winget install --id Python.Python.3.13
+winget install --id OpenJS.NodeJS.LTS
+```
+
 ## Running it
 
 Open `index.html` — but over `http://`, not `file://`, because it fetches the data files and
