@@ -15,6 +15,7 @@
 
 const I18N = {
     es: {
+        'JavaScript licence information': 'Información de licencias de JavaScript',
         // Tabs
         'Countries': 'Países',
         'Gazettes': 'Diarios oficiales',
@@ -132,6 +133,7 @@ const I18N = {
     },
 
     'pt-BR': {
+        'JavaScript licence information': 'Informações de licença do JavaScript',
         // Tabs
         'Countries': 'Países',
         'Gazettes': 'Diários Oficiais',
@@ -249,6 +251,7 @@ const I18N = {
     },
 
     ja: {
+        'JavaScript licence information': 'JavaScriptのライセンス情報',
         // Tabs
         'Countries': '国',
         'Gazettes': '官報',
@@ -366,6 +369,7 @@ const I18N = {
     },
 
     ru: {
+        'JavaScript licence information': 'Сведения о лицензиях JavaScript',
         // Tabs
         'Countries': 'Страны',
         'Gazettes': 'Офиц. издания',
