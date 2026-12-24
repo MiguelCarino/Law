@@ -482,9 +482,9 @@
   /* The source-kind badge as plain rgba: index.html draws it with
      color-mix(), which the PDF's html2canvas cannot read ("unsupported color
      function"), so Download PDF failed on every record. The sheet loads
-     carino-ui.css without a theme, so --info there is always #38bdf8 and
+     carino-ui.css without a theme, so --info there is always #1399cd and
      these are the same colours. */
-  var SHEET_FLAT_COLOURS = '.b-kind{border-color:rgba(56,189,248,.35);background:rgba(56,189,248,.07);}';
+  var SHEET_FLAT_COLOURS = '.b-kind{border-color:rgba(19,153,205,.35);background:rgba(19,153,205,.07);}';
   var PAPER = {                             // printable box = paper minus the @page margins
     a4:     { css: 'A4',     w: 210,   h: 297 },
     letter: { css: 'letter', w: 215.9, h: 279.4 }
